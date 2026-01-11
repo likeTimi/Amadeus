@@ -1,4 +1,4 @@
-# qasm
+# BulkPDF
 
 An interactive theme editor for Emacs.
 
