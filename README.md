@@ -1,4 +1,4 @@
-# BulkPDF
+# fluffy
 
 An interactive theme editor for Emacs.
 
