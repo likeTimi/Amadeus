@@ -1,4 +1,4 @@
-# fluffy
+# accessibilitymake
 
 An interactive theme editor for Emacs.
 
