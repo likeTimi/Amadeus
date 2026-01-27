@@ -1,4 +1,4 @@
-# accessibilitymake
+# kyodai
 
 An interactive theme editor for Emacs.
 
