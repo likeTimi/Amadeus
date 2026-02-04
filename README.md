@@ -1,4 +1,4 @@
-# kyodai
+# Amadeus
 
 An interactive theme editor for Emacs.
 
